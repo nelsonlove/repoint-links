@@ -1,0 +1,9 @@
+{
+  "id": "repoint-links",
+  "name": "Repoint Links",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Repoint broken wikilinks at a note: name a link, choose a note, and replace every [[link]] across the vault.",
+  "author": "Nelson",
+  "isDesktopOnly": false
+}
